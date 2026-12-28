@@ -2,12 +2,12 @@
 
 Get your copy here:
 
-- [The Complete BGS Guide v4 2027 Word](guides/sinc/The%20Complete%20BGS%20Guide%20v4.docx)
-- [The Complete BGS Guide v4 2027 PDF](/bgsguide.pdf)
+- [The Complete BGS Guide v4 2027 Word DRAFT](/guides/sinc/The%20Complete%20BGS%20Guide%20v4.docx)
+- [The Complete BGS Guide v4 2027 PDF DRAFT](/bgsguide.pdf)
 
 Please send any errors or corrections to the [ED BGS Discord](https://discord.gg/PZwERyb) in the #bgs-feedback channel.
 
-# Elite BGS Science Repo
+## Elite BGS Science Repo
 
 This is a repo containing a list of basic research on Elite Dangerous: Odyssey to validate assumptions about the background simulation, questions, hypotheses, predictions, variables, controlled variables, risk assessment, materials (if any), method and design, and results with test data. This repo is a way to document experiments and their results that validate or disprove the data we see.
 
@@ -21,14 +21,14 @@ We will go into each experiment with zero assumptions. The best science is resul
 
 The papers in this repo are built using markdown-paper. Install:
 
-#### Debian
+### Debian
 
 ```shell
 sudo apt-get install pandoc pandoc-citeproc texlive ghostscript texlive-bibtex-extra texlive-science fonts-lato texlive-fonts-extra texlive-publishers
 pip install pandoc-fignos
 ```
 
-#### Fedora or CentOS
+### Fedora or CentOS
 
 ```shell
 sudo dnf install pandoc texlive-scheme-medium ghostscript texlive-collection-bibtexextra texlive-collection-mathscience lato-fonts texlive-lato texlive-latex-fonts texlive-collection-fontsrecommended texlive-collection-latexrecommended texlive-collection-fontsextra texlive-collection-publishers ghc-citeproc
@@ -40,6 +40,9 @@ pip install pandoc-fignos pandoc-citeproc
 ### Validating BGS Guides
 
 Get your copy here:
+
+- [The Complete BGS Guide v4 2027 Word DRAFT](/guides/sinc/The%20Complete%20BGS%20Guide%20v4.docx)
+- [The Complete BGS Guide v4 2027 PDF DRAFT](/bgsguide.pdf)
 
 - [SINC The Complete BGS Guide 2024 Word](guides/sinc/The%20Complete%20BGS%20Guide%202024.docx)
 - [SINC The Complete BGS Guide 2024 PDF](guides/sinc/The%20Complete%20BGS%20Guide%202024.pdf)
