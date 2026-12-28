@@ -1,21 +1,21 @@
-# BGS Guide 3.0 - 2025 is in draft
+# BGS Guide 4.0 - 2027 DRAFT For Comments
 
 Get your copy here:
 
-- [SINC The Complete BGS Guide 2025 Word](guides/sinc/The%20Complete%20BGS%20Guide%202025.docx)
-- [SINC The Complete BGS Guide 2025 PDF - note new URL!](/bgsguide.pdf)
+- [The Complete BGS Guide v4 2027 Word](guides/sinc/The%20Complete%20BGS%20Guide%20v4.docx)
+- [The Complete BGS Guide v4 2027 PDF](/bgsguide.pdf)
 
-Please send any errors or corrections at the [ED BGS Discord](https://discord.gg/PZwERyb) in the #bgs-feedback channel.
+Please send any errors or corrections to the [ED BGS Discord](https://discord.gg/PZwERyb) in the #bgs-feedback channel.
 
 # Elite BGS Science Repo
 
-This is a repo containing a list of basic research into Elite Dangerous: Odyssey to validate assumptions on the background simulation, questions, hypotheses, predictions, variables, controlled variables, risk assessment, materials (if any), method and design, results with test data. This repo is a way to document experiments and their results that validate or disprove the data we see.
+This is a repo containing a list of basic research on Elite Dangerous: Odyssey to validate assumptions about the background simulation, questions, hypotheses, predictions, variables, controlled variables, risk assessment, materials (if any), method and design, and results with test data. This repo is a way to document experiments and their results that validate or disprove the data we see.
 
-Sadly, FDev don't often document what are the limits or assumptions of BGS, so it's up to us to work out what's helpful, and when does it become more useful to spread effort over alts. We really want to make BGS less a second job and more of a passion by giving Cmdrs the knowledge to best use their time.
+Sadly, FDev don't often document what are the limits or assumptions of BGS, so it's up to us to work out what's helpful, and when does it become more useful to spread effort over alts. We really want to make BGS less of a second job and more of a passion by giving Cmdrs the knowledge to make the best use of their time.
 
-We will use the standard scientific method, using sequential analysis to optimize results. What this means is that we will try a few things until it is clear that we have either concluded that it has no real effect, but also to explore what are the likely variables for a particular question. This may require some level of probability or other maths capability to ensure that our biases are not the biases of the data, or allow the replication of results using our methodology.
+We will use the standard scientific method, using sequential analysis to optimize results. What this means is that we will try a few things until it is clear that we have either concluded that it has no real effect, or we have explored what the likely variables are for a particular question. This may require some level of probability or other maths capability to ensure that our biases are not the biases of the data, or allow the replication of results using our methodology.
 
-We will go into each experiment with zero assumptions. The best science are results that surprise the researchers.
+We will go into each experiment with zero assumptions. The best science is results that surprise the researchers.
 
 ## Build instructions
 
